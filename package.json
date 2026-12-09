@@ -1,0 +1,10 @@
+{
+  "name": "demo-auth-api",
+  "version": "1.0.0",
+  "description": "Small demo project for the Claude + GitHub code change presentation",
+  "main": "src/controllers/auth.controller.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
