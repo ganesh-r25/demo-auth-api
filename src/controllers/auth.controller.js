@@ -7,8 +7,8 @@ function login(req, res) {
   const user = USERS.find((u) => u.email === email && u.password === password);
 
   if (!user) {
-    // Current behaviour: invalid login returns HTTP 500 (wrong, should be 401)
-    return res.status(500).json({ error: 'Invalid login' });
+    // Invalid login returns HTTP 401
+    return res.status(401).json({ error: 'Invalid login' });
   }
 
   return res.status(200).json({ message: 'Login successful', email: user.email });
